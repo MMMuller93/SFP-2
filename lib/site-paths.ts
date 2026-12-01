@@ -17,7 +17,4 @@ export const SITE_PATHS = {
   agentInsights: '/agents/insights/',
 } as const;
 
-// Company pages live under this prefix; there is no index page at the prefix itself.
-export const COMPANIES_PREFIX = '/private-markets/companies/';
-
 export const canonicalPath = (pathname: string) => pathname === '/' ? '/' : `${pathname.replace(/\/+$/, '')}/`;
